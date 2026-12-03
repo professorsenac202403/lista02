@@ -37,7 +37,7 @@ programa
 		se(ano < 0 ou mes < 0 ou mes > 12){
 			valida = falso  
 		}
-		se(dias < 1 ou dias > totalDias){
+		se(dia < 1 ou dia > totalDias){
 			valida = falso
 		}
 
@@ -55,7 +55,7 @@ programa
  * Esta seção do arquivo guarda informações do Portugol Studio.
  * Você pode apagá-la se estiver utilizando outro editor.
  * 
- * @POSICAO-CURSOR = 572; 
+ * @POSICAO-CURSOR = 122; 
  * @PONTOS-DE-PARADA = ;
  * @SIMBOLOS-INSPECIONADOS = ;
  * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
